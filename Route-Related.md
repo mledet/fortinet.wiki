@@ -74,7 +74,7 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
   * disable*
     * Session marked dirty / route lookup performed for new outgoing interface.
 
-Session SNAT Routing
+### Session SNAT Routing
 
 - SNAT Route Changes [article](https://community.fortinet.com/t5/FortiGate/Troubleshooting-Tip-Routing-Changes-and-SNAT-snat-route-change/ta-p/193787?externalID=FD40943)
   - Configured globally
