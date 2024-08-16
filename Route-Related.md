@@ -19,6 +19,7 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
 
 * Asymmetric Routing  (BAD) [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Differences-between-asymmetric-routing-and/ta-p/194040)
   * Global or Per VDOM
+  * SYSTEM: set asymroute enable
   * Reduces security / AV/IPS less effective.
   * Gate becomes stateless firewall.
 
