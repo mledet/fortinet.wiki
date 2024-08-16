@@ -28,7 +28,7 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
 * Auxiliary Sessions [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Differences-between-asymmetric-routing-and/ta-p/194040) [article with SDWAN](https://community.fortinet.com/t5/FortiGate/Troubleshooting-Tip-Routing-Changes-and-SNAT-snat-route-change/ta-p/193787?externalID=FD40943)
   * System: 
     * set auxiliary-sessions enable|disable*
-  * In ECMP where traffic in/out on different interfaces auxiliary sessions can fix issues with some TCP traffic.
+  * In ECMP where traffic in/out on different interfaces auxiliary sessions can fix issues with some (Which?) TCP traffic.
   * Reduces CPU impact since sessions can be offloaded.
   * Multi-session is enabled to match the various interfaces 
 
