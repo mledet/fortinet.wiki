@@ -14,10 +14,16 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
 
 [Policy Routing Enhancements for Traffic in Reply Direction](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Policy-Routing-Enhancements-for-Traffic-in-Reply/ta-p/201620)
 
+
+### Asymmetric Routing
+
 * Asymmetric Routing  (BAD) [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Differences-between-asymmetric-routing-and/ta-p/194040)
   * Global or Per VDOM
   * Reduces security / AV/IPS less effective.
   * Gate becomes stateless firewall.
+
+
+### Auxiliary Sessions
 
 * Auxiliary Sessions [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Differences-between-asymmetric-routing-and/ta-p/194040) [article with SDWAN](https://community.fortinet.com/t5/FortiGate/Troubleshooting-Tip-Routing-Changes-and-SNAT-snat-route-change/ta-p/193787?externalID=FD40943)
   * System: 
@@ -26,12 +32,16 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
   * Reduces CPU impact since sessions can be offloaded.
   * Multi-session is enabled to match the various interfaces 
 
+### TCP w/o SYN
+
 * tcp-without-syn [article](https://community.fortinet.com/t5/FortiGate/Technical-Note-Enable-creation-of-TCP-session-on-the-firewall/ta-p/191772)
   * Session created with out initial syn (BAD)
   * Supports
     * Session table creation even without a SYN packet
     * Session synchronization to HA Slave
     * NP offloading
+
+### TCP Anti-Replay
 
 * anti-replay (packet replay / tcp sequence check) [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Anti-Replay-option-support-per-policy/ta-p/191435)
   * Global: config system global
@@ -44,6 +54,8 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
       * All loose plus verifies SYN packet sequence is calculated correctly value for each new session.
       * Prevents SYN flooding
 
+### RPF Checks
+
 * RPF Checks [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Reverse-path-forwarding-check-not-working-for/ta-p/230015)
   * Applies to packets in original direction / not reply direction
   * Loose*
@@ -52,6 +64,8 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
     * Best route only
   * set src-check disable  (Per Interface)
 
+### Session Route Preservation
+
 * Preserve Session Routes [article](https://community.fortinet.com/t5/FortiGate/Technical-Tip-Enabling-the-preserve-session-route/ta-p/197976)
   * Configured per interface
     * set preserve-session-route 
@@ -59,6 +73,8 @@ If either Auxiliary Sessions or Asymmetric Routing is enabled this behavior chan
     * Session not marked dirty so no route lookup and session egress interface is maintained along with next hop.
   * disable*
     * Session marked dirty / route lookup performed for new outgoing interface.
+
+Session SNAT Routing
 
 - SNAT Route Changes [article](https://community.fortinet.com/t5/FortiGate/Troubleshooting-Tip-Routing-Changes-and-SNAT-snat-route-change/ta-p/193787?externalID=FD40943)
   - Configured globally
