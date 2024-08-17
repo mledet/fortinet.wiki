@@ -28,4 +28,9 @@ The process is as follows:
 
 ![](https://www.miniorange.com/blog/assets/2023/radius-server.webp)
 
+### PAP
+
+![](https://www.networkradius.com/assets/img/2022/how-PAP-works-outline-font.svg)
+
+
 
