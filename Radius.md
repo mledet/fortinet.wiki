@@ -32,5 +32,17 @@ The process is as follows:
 
 ![](https://www.networkradius.com/assets/img/2022/how-PAP-works-outline-font.svg)
 
+### CHAP
+
+![](https://www.networkradius.com/assets/img/2022/how-CHAP-works-outline-font.svg)
+
+### MSCHAP
+
+![](https://www.networkradius.com/assets/img/2022/how-MSCHAP-works-outline-font.svg)
+
+### EAP MSCHAP
+
+![](https://www.networkradius.com/assets/img/2022/how-EAP-MSCHAP-works-outline-font.svg)
+
 
 
