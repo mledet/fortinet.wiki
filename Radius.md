@@ -26,6 +26,6 @@ The three components used in radius are:
 
 The process is as follows:
 
-![](https://jumpcloud.com/wp-content/uploads/2022/05/RADIUS-Authentication-Process.png)
+![](https://www.miniorange.com/blog/assets/2023/radius-server.webp)
 
 
