@@ -14,15 +14,13 @@ end
 2. Implement changes and verify that you still have access.  If you lose access, just wait until the timeout period expires and access will be restored when the configuration is reverted.
 
 3. Prevent the configuration revert
-1
+```
 execute cfg save
-
+```
 4. Re-enable Auto-save and disable Auto-revert.
-1
-2
-3
+```
 config system global
         set cfg-save automatic
 end
-
+```
  
