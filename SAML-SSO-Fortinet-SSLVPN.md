@@ -16,16 +16,16 @@ Microsoft Entra ID P1 or P2 for group-based assignment
 ### Manage Microsoft Entra ID
 ![](image.png)<!-- {"width":271} -->
 
-### Next click Enterprise Application in left hand menu
+Next click Enterprise Application in left hand menu
 ![](image%202.png)<!-- {"width":271} -->
 
-### Click New Application
+Click New Application
 ![](image%203.png)<!-- {"width":282} -->
 
-### Search for FortiGate SSLVPN Application
+Search for FortiGate SSLVPN Application
 ![](image%204.png)<!-- {"width":282} -->![](image%205.png)<!-- {"width":384} -->
 
-### Click Create; Then click setup single signon
+Click Create; Then click setup single signon
 ![](image%206.png)<!-- {"width":668} -->
 
 Next Select SAML
